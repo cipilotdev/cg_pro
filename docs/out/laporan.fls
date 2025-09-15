@@ -195,9 +195,6 @@ INPUT /usr/share/texmf-dist/fonts/vf/adobe/times/ptmr8t.vf
 INPUT /usr/share/texmf-dist/fonts/tfm/adobe/times/ptmr8r.tfm
 INPUT /usr/share/texmf-dist/fonts/vf/adobe/courier/pcrr8t.vf
 INPUT /usr/share/texmf-dist/fonts/tfm/adobe/courier/pcrr8r.tfm
-INPUT ./kesimpulan.tex
-INPUT ./kesimpulan.tex
-INPUT kesimpulan.tex
 INPUT out/laporan.aux
 INPUT out/laporan.out
 INPUT out/laporan.out

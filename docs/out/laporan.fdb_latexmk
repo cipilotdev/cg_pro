@@ -1,6 +1,6 @@
 # Fdb version 4
-["pdflatex"] 1757907317.53095 "/home/david/Downloads/cg_pro/docs/laporan.tex" "out/laporan.pdf" "laporan" 1757907318.79601 0
-  "/home/david/Downloads/cg_pro/docs/laporan.tex" 1757907289.58797 673 6183a25ea2c35ce11767cc45aa10cb36 ""
+["pdflatex"] 1757920705.41817 "/home/david/Downloads/cg_pro/docs/laporan.tex" "out/laporan.pdf" "laporan" 1757920706.46792 0
+  "/home/david/Downloads/cg_pro/docs/laporan.tex" 1757920703.5936 566 92184314f41998825f5d67eeca724e1e ""
   "/usr/share/texmf-dist/fonts/enc/dvips/base/8r.enc" 1755987285 4850 80dc9bab7f31fb78a000ccfed0e27cab ""
   "/usr/share/texmf-dist/fonts/map/fontname/texfonts.map" 1755987285 3524 cb3e574dea2d1052e39280babc910dc8 ""
   "/usr/share/texmf-dist/fonts/tfm/adobe/courier/pcrr8r.tfm" 1755987285 1292 bd42be2f344128bff6d35d98474adfe3 ""
@@ -94,11 +94,10 @@
   "/usr/share/texmf-dist/web2c/texmf.cnf" 1755987285 42087 b0f9697c952c8f5a8eede4134282cb0d ""
   "/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map" 1756337328 5311557 9da84c45f5b388655502706482323571 ""
   "/var/lib/texmf/web2c/pdftex/pdflatex.fmt" 1756337193 2008250 a50e7f9d59a4c32b4c36bdb4ffafa024 ""
-  "analisa.tex" 1757907317.22373 2108 a876c714bf614d1427e01925509fe518 ""
-  "kesimpulan.tex" 1757900202.76223 0 d41d8cd98f00b204e9800998ecf8427e ""
-  "laporan.tex" 1757907289.58797 673 6183a25ea2c35ce11767cc45aa10cb36 ""
-  "out/laporan.aux" 1757907318.69372 350 459e55a7f802ac3f5c1914affd513a08 "pdflatex"
-  "out/laporan.out" 1757907318.69472 201 c6029d4b1389abcdb4259d1a2c0fb676 "pdflatex"
+  "analisa.tex" 1757907418.9595 2111 1b4e6e3d4e2c6a52562f4d9fe56262c5 ""
+  "laporan.tex" 1757920703.5936 566 92184314f41998825f5d67eeca724e1e ""
+  "out/laporan.aux" 1757920706.37032 257 8d0fb2833fe3d19359f9035805d88f5e "pdflatex"
+  "out/laporan.out" 1757920706.37132 107 b24e9b8fe1c067a4934ad0cced21c607 "pdflatex"
   (generated)
   "out/laporan.aux"
   "out/laporan.log"
