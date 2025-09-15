@@ -1,0 +1,16 @@
+\subsection*{Kenapa tidak dapat memasukkan angka negatif }
+Jika kita perhatikan pada kode program di bawah ini, kita dapat melihat bahwa nilai dari delta\_x dan delta\_y dapat bernilai negatif. Namun, pada kode program tersebut, nilai negatif tersebut tidak digunakan untuk menentukan arah pergerakan pixel pada layar. Hal ini karena fungsi \texttt{setcolor(RED)} hanya mengatur warna pixel yang akan digambar, bukan arah pergerakan pixel. 
+
+\catcode`\_=12
+\begin{verbatim}
+    /* if (delta_x >= 0) xtemp = 1;
+    else xtemp = -1;
+
+    if (delta_y >= 0) ytemp = 1; 
+    else ytemp = -1; */
+\end{verbatim}
+\catcode`\_=8
+
+Sehingga jika kita ingin menggambar pada arah negatif, kita perlu menyesuaikan logika pada kode program tersebut agar dapat menangani nilai negatif dari delta\_x dan delta\_y. Salah satu cara yang dapat dilakukan adalah dengan menggunakan fungsi \texttt(abs()) untuk mengambil nilai absolut dari delta\_x dan delta\_y, sehingga kita dapat menggambar pada arah negatif dengan benar. Namun, perlu diingat bahwa penggunaan nilai absolut ini hanya berlaku untuk menentukan jarak pixel yang akan digunakan untuk menggambar, bukan untuk menentukan arah pergerakan pixel pada layar.
+
+ % Kita dapat menggunakan logika tambahan untuk menentukan arah pergerakan pixel berdasarkan tanda dari delta\_x dan delta\_y. Misalnya kita dapat menggunakan kondisi if-else untuk menentukan apakah delta\_x dan delta\_y bernilai positif atau negatif, dan menyesuaikan arah pergerakan pixel sesuai dengan tanda tersebut. Dengan cara ini, kita dapat menggambar pada arah negatif dengan benar tanpa mengubah logika utama dari algoritma Bresenham. Namun, perlu diingat bahwa penggunaan nilai absolut ini hanya berlaku untuk menentukan jarak pixel yang akan digunakan untuk menggambar, bukan untuk menentukan arah pergerakan pixel pada layar. Oleh karena itu, kita perlu menyesuaikan logika pada kode program tersebut agar dapat menangani nilai negatif dari delta\_x dan delta\_y dengan benar. Dengan cara ini, kita dapat menggambar pada arah negatif dengan benar tanpa mengubah logika utama dari algoritma Bresenham.
